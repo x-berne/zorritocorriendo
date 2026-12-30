@@ -9,34 +9,6 @@
 <body>
   <canvas id="canvas"></canvas>
 
-  <nav id="hud" class="hud" aria-label="Controles de animación">
-    <div class="hud-group">
-      <button id="btn-play-pause" class="btn" aria-label="Play o Pausa">PLAY</button>
-      <button id="btn-prev" class="btn btn-icon" aria-label="Fotograma anterior">◀</button>
-      <button id="btn-next" class="btn btn-icon" aria-label="Fotograma siguiente">▶</button>
-    </div>
-
-    <div class="hud-divider"></div>
-
-    <div class="hud-group">
-      <span id="frame-indicator" class="frame-indicator" aria-live="polite">01/11</span>
-    </div>
-
-    <div class="hud-divider"></div>
-
-    <div class="fps-control">
-      <input type="range" id="fps-slider" class="slider" min="1" max="60" value="12" aria-label="Control de fotogramas por segundo">
-      <span id="fps-value" class="fps-value">12 FPS</span>
-    </div>
-
-    <div class="hud-divider"></div>
-
-    <div class="hud-group">
-      <button id="btn-theme" class="btn btn-theme" aria-label="Cambiar fondo manualmente (tecla B)">01 SUNBURST</button>
-      <button id="btn-sync" class="btn btn-sync active" aria-label="Alternar sincronización con frames (tecla S)">SYNC: ON</button>
-    </div>
-  </nav>
-
   <script type="module" src="js/app.js"></script>
 </body>
 </html>
